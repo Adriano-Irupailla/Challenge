@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina el Número | By Neo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3534/3534039.png" type="image/png">
+</head>
+<body>
+
+    <div class="container">
+        <h1>¡Adivina el Número! 🎲</h1>
+        <p class="instrucciones">He pensado en un número del 1 al 10. ¿Puedes adivinar cuál es?</p>
+        
+        <div class="input-area">
+            <input type="number" id="numero-intento" min="1" max="10" placeholder="Tu número...">
+            <button id="adivinar-btn">Adivinar</button>
+        </div>
+        
+        <p id="mensaje" class="mensaje"></p>
+        
+        <button id="nuevo-juego-btn" class="nuevo-juego-btn">Nuevo Juego</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
